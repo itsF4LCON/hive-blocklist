@@ -1,5 +1,14 @@
 [
  {
+  "week": "2026-W47",
+  "title": "2026-W47: 63,594 attacks from 416 addresses",
+  "period_start": "2026-11-16",
+  "period_end": "2026-11-23",
+  "events": 63594,
+  "ips": 416,
+  "summary": "Attacks were up 20.0% from 2026-W46 (52,994 then)."
+ },
+ {
   "week": "2026-W46",
   "title": "2026-W46: 52,994 attacks from 322 addresses",
   "period_start": "2026-11-09",
