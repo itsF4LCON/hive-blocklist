@@ -1,0 +1,216 @@
+{
+ "week": "2026-W48",
+ "period_start": "2026-11-23",
+ "period_end": "2026-11-30",
+ "generated_at": 1796028755,
+ "totals": {
+  "events": 88357,
+  "ips": 614,
+  "ipv4": 614,
+  "ipv6": 0,
+  "ssh_ips": 484,
+  "http_ips": 130
+ },
+ "change": {
+  "events": 38.9,
+  "ips": 47.6
+ },
+ "ips": {
+  "new": 500,
+  "returning": 114,
+  "dropped": 302
+ },
+ "previous": "2026-W47",
+ "top": {
+  "usernames": [
+   {
+    "k": "root",
+    "n": 61154
+   },
+   {
+    "k": "ubuntu",
+    "n": 2871
+   },
+   {
+    "k": "admin",
+    "n": 1913
+   },
+   {
+    "k": "user",
+    "n": 963
+   },
+   {
+    "k": "deploy",
+    "n": 466
+   }
+  ],
+  "passwords": [
+   {
+    "k": "123456",
+    "n": 1903
+   },
+   {
+    "k": "123",
+    "n": 895
+   },
+   {
+    "k": "1234",
+    "n": 733
+   },
+   {
+    "k": "12345678",
+    "n": 477
+   },
+   {
+    "k": "root",
+    "n": 430
+   }
+  ],
+  "paths": [
+   {
+    "k": "/.env",
+    "n": 131
+   },
+   {
+    "k": "/SDK/webLanguage",
+    "n": 98
+   },
+   {
+    "k": "/favicon.ico",
+    "n": 89
+   },
+   {
+    "k": "/robots.txt",
+    "n": 18
+   },
+   {
+    "k": "/login",
+    "n": 15
+   }
+  ],
+  "countries": [
+   {
+    "k": "SG",
+    "n": 36016
+   },
+   {
+    "k": "US",
+    "n": 22431
+   },
+   {
+    "k": "FR",
+    "n": 10556
+   },
+   {
+    "k": "RU",
+    "n": 4253
+   },
+   {
+    "k": "GB",
+    "n": 3396
+   }
+  ],
+  "user_agents": [
+   {
+    "k": "curl/8.7.1",
+    "n": 731
+   },
+   {
+    "k": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "n": 525
+   },
+   {
+    "k": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.140 Safari/537.36",
+    "n": 226
+   },
+   {
+    "k": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36",
+    "n": 160
+   },
+   {
+    "k": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+    "n": 117
+   }
+  ]
+ },
+ "top_ips": [
+  {
+   "ip": "168.144.38.64",
+   "ssh": 35350,
+   "http": 0,
+   "last_seen": 1796026487
+  },
+  {
+   "ip": "156.227.238.217",
+   "ssh": 4016,
+   "http": 0,
+   "last_seen": 1795701052
+  },
+  {
+   "ip": "109.160.32.177",
+   "ssh": 2572,
+   "http": 0,
+   "last_seen": 1795748038
+  },
+  {
+   "ip": "109.160.32.107",
+   "ssh": 1286,
+   "http": 0,
+   "last_seen": 1795846964
+  },
+  {
+   "ip": "109.160.32.128",
+   "ssh": 1286,
+   "http": 0,
+   "last_seen": 1795677361
+  },
+  {
+   "ip": "109.160.32.136",
+   "ssh": 1286,
+   "http": 0,
+   "last_seen": 1795691263
+  },
+  {
+   "ip": "109.160.32.137",
+   "ssh": 1286,
+   "http": 0,
+   "last_seen": 1795916932
+  },
+  {
+   "ip": "109.160.32.163",
+   "ssh": 1286,
+   "http": 0,
+   "last_seen": 1795863895
+  },
+  {
+   "ip": "109.160.32.169",
+   "ssh": 1286,
+   "http": 0,
+   "last_seen": 1795933760
+  },
+  {
+   "ip": "109.160.32.174",
+   "ssh": 1286,
+   "http": 0,
+   "last_seen": 1795722774
+  }
+ ],
+ "lists": {
+  "ips.txt": "https://raw.githubusercontent.com/itsF4LCON/hive-blocklist/main/lists/ips.txt",
+  "ipv4.txt": "https://raw.githubusercontent.com/itsF4LCON/hive-blocklist/main/lists/ipv4.txt",
+  "ipv6.txt": "https://raw.githubusercontent.com/itsF4LCON/hive-blocklist/main/lists/ipv6.txt",
+  "ips.json": "https://raw.githubusercontent.com/itsF4LCON/hive-blocklist/main/lists/ips.json",
+  "nginx-deny.conf": "https://raw.githubusercontent.com/itsF4LCON/hive-blocklist/main/lists/nginx-deny.conf",
+  "ipset.txt": "https://raw.githubusercontent.com/itsF4LCON/hive-blocklist/main/lists/ipset.txt"
+ },
+ "highlights": [
+  "Attacks were up 38.9% from 2026-W47 (63,594 then).",
+  "500 addresses are new this week, 114 came back and 302 dropped off the list.",
+  "The busiest address, 168.144.38.64, made 35,350 attempts.",
+  "The most tried password was \"123456\" (1,903 times).",
+  "The most tried username was \"root\".",
+  "The most probed web path was /.env (131 requests).",
+  "SG was the top source country, with 41% of all events."
+ ],
+ "title": "2026-W48: 88,357 attacks from 614 addresses"
+}
